@@ -50,12 +50,12 @@ the specific numbers.
 
 | Ref | Section | Claim | Timestamp |
 |---|---|---|---|
-| K-W1 | Pretraining overview | The base model is a *document completion engine*; everything the fine-tuned model "knows" is first learned as next-token prediction over the pretraining corpus. | _(learner records timestamp at viewing)_ |
-| K-W2 | SFT | Supervised fine-tuning teaches the model to prefer helpful completions on paired instruction/response data; this is where "assistant-shape" behaviour comes from. | _(learner records timestamp at viewing)_ |
-| K-W3 | RLHF | The reward model is trained from human comparisons; RLHF shifts the distribution of completions without adding new knowledge. | _(learner records timestamp at viewing)_ |
-| K-W4 | System-1 / System-2 | LLMs default to *system-1* (shallow, fast) continuations; eliciting *system-2* (deliberate reasoning) requires scaffolding — CoT, scratchpads, tool use. | _(learner records timestamp at viewing)_ |
-| K-W5 | Conditioning, not commanding | The prompt *conditions the sampler*; instruction-following is a trained behaviour, not an architectural guarantee. | _(learner records timestamp at viewing)_ |
-| K-W6 | Tools / retrieval | Tool use and retrieval *move work out of the model's weights* and into the context window the Prompt Engineer controls. | _(learner records timestamp at viewing)_ |
+| K-W1 | Pretraining overview | The base model is a *document completion engine*; everything the fine-tuned model "knows" is first learned as next-token prediction over the pretraining corpus. | *(learner records timestamp at viewing)* |
+| K-W2 | SFT | Supervised fine-tuning teaches the model to prefer helpful completions on paired instruction/response data; this is where "assistant-shape" behaviour comes from. | *(learner records timestamp at viewing)* |
+| K-W3 | RLHF | The reward model is trained from human comparisons; RLHF shifts the distribution of completions without adding new knowledge. | *(learner records timestamp at viewing)* |
+| K-W4 | System-1 / System-2 | LLMs default to *system-1* (shallow, fast) continuations; eliciting *system-2* (deliberate reasoning) requires scaffolding — CoT, scratchpads, tool use. | *(learner records timestamp at viewing)* |
+| K-W5 | Conditioning, not commanding | The prompt *conditions the sampler*; instruction-following is a trained behaviour, not an architectural guarantee. | *(learner records timestamp at viewing)* |
+| K-W6 | Tools / retrieval | Tool use and retrieval *move work out of the model's weights* and into the context window the Prompt Engineer controls. | *(learner records timestamp at viewing)* |
 
 #### Practical-advice claims (Karpathy, Part 2 — "GPT in Practice")
 
@@ -99,7 +99,7 @@ is doing" and "practical advice" buckets combined. At least 3 `[?]` entries.
 
 | Framing (chapter 05) | Where argued in the paper | One-line gloss |
 |---|---|---|
-| **"The prompt is the task description, not the training set."** | The paper opens by arguing few-shot examples *reorient* the model to pretraining-implicit tasks rather than teaching the task at inference time. See the paper's **"Few-shot examples as task location, not training" / Introduction & §2** discussion. _(Learners should confirm the exact section header against their copy of the PDF when writing it up.)_ | Examples remind the model of a known task; they do not teach a new one. |
+| **"The prompt is the task description, not the training set."** | The paper opens by arguing few-shot examples *reorient* the model to pretraining-implicit tasks rather than teaching the task at inference time. See the paper's **"Few-shot examples as task location, not training" / Introduction & §2** discussion. *(Learners should confirm the exact section header against their copy of the PDF when writing it up.)* | Examples remind the model of a known task; they do not teach a new one. |
 | **"The prompt is a program whose semantics is defined by the model."** | The paper's **"prompt programming" framing in §1 and §3** — each model is an *interpreter* with its own semantics for the same prompt text. | Same prompt, different interpreter, different program behaviour. |
 | **"Prompt engineering is the design of task framings."** | The paper's **"task reframing" examples in §4** — translation framed as fill-in-the-blank, Q&A framed as monologue, etc. | Reframe the task before you tune the wording. |
 | **"Prompt programs have semantics beyond the literal instructions."** | The paper's **"meta-prompts" and persona-style conditioning discussion in §5** — tone, register, and discourse convention condition the sampler. | The words around the instruction matter as much as the instruction. |
