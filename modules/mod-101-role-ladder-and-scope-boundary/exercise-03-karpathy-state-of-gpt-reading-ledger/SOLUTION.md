@@ -204,11 +204,11 @@ If the PR description contains no user-visible change, output exactly
 
 | Change | Kind | Why |
 |---|---|---|
-| Role reframed from "assistant that summarises" → "drafter writing for a user, not an engineer" | **Semantic** — recruits a release-notes-shape slice of pretraining rather than a code-summary slice (Reynolds & McDonell "task framing"). |
-| Added `Reasoning:` → `Summary:` structure | **Semantic** — this is Karpathy's "give it time to think" applied to a classification-shaped sub-decision (user-visible vs. implementation detail). |
-| Added "omit implementation detail; name user-visible changes" | **Wording** — tightens an under-specified "release notes" into concrete criteria. |
-| Added the "no user-visible change" fall-through | **Semantic** — the prompt now has a *degenerate-case policy* (Reynolds & McDonell "programs are defined by what they refuse as much as what they produce"). |
-| Preserved the `<pr_description>` tag | **Wording** — structural consistency only. |
+| Role reframed from "assistant that summarises" → "drafter writing for a user, not an engineer" | **Semantic** | Recruits a release-notes-shape slice of pretraining rather than a code-summary slice (Reynolds & McDonell "task framing"). |
+| Added `Reasoning:` → `Summary:` structure | **Semantic** | Karpathy's "give it time to think" applied to a classification-shaped sub-decision (user-visible vs. implementation detail). |
+| Added "omit implementation detail; name user-visible changes" | **Wording** | Tightens an under-specified "release notes" into concrete criteria. |
+| Added the "no user-visible change" fall-through | **Semantic** | The prompt now has a *degenerate-case policy* (Reynolds & McDonell "programs are defined by what they refuse as much as what they produce"). |
+| Preserved the `<pr_description>` tag | **Wording** | Structural consistency only. |
 
 **Grader check:** before/after prompt present; ≥ 1 change flagged
 *semantic*; ≥ 1 flagged *wording*; the distinction is defensible.
