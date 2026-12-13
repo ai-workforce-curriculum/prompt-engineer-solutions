@@ -2,21 +2,21 @@
 
 AI Workforce Curriculum · Level 30 · [learning](https://github.com/ai-workforce-curriculum/prompt-engineer-learning) · [solutions](https://github.com/ai-workforce-curriculum/prompt-engineer-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
-**Overall: 50%**
+**Overall: 58%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `░░░░░░░░░░` 0% | 0/65 exercises solved |
+| Solutions | `██░░░░░░░░` 17% | 11/65 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-role-ladder-and-scope-boundary` | ✅ Complete | 15,216 | 7 | 5 | — | 0/5 |
-| `mod-102-prompt-pattern-vocabulary` | ✅ Complete | 23,681 | 7 | 6 | — | 0/6 |
+| `mod-101-role-ladder-and-scope-boundary` | ✅ Complete | 15,216 | 7 | 5 | — | 5/5 |
+| `mod-102-prompt-pattern-vocabulary` | ✅ Complete | 23,681 | 7 | 6 | — | 6/6 |
 | `mod-103-prompt-specifications-from-product-briefs` | ✅ Complete | 25,782 | 7 | 5 | — | 0/5 |
 | `mod-104-cross-provider-prompt-authoring` | ✅ Complete | 23,285 | 7 | 6 | — | 0/6 |
 | `mod-105-prompt-versioning-and-lifecycle` | ✅ Complete | 18,805 | 7 | 5 | — | 0/5 |
