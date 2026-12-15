@@ -4,12 +4,12 @@ AI Workforce Curriculum · Level 30 · [learning](https://github.com/ai-workforc
 
 _Generated 2026-12-13 by `aicg org completeness`._
 
-**Overall: 58%**
+**Overall: 63%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `██░░░░░░░░` 17% | 11/65 exercises solved |
+| Solutions | `██░░░░░░░░` 26% | 17/65 exercises solved |
 
 ## Modules
 
@@ -18,7 +18,7 @@ _Generated 2026-12-13 by `aicg org completeness`._
 | `mod-101-role-ladder-and-scope-boundary` | ✅ Complete | 15,216 | 7 | 5 | — | 5/5 |
 | `mod-102-prompt-pattern-vocabulary` | ✅ Complete | 23,681 | 7 | 6 | — | 6/6 |
 | `mod-103-prompt-specifications-from-product-briefs` | ✅ Complete | 25,782 | 7 | 5 | — | 0/5 |
-| `mod-104-cross-provider-prompt-authoring` | ✅ Complete | 23,285 | 7 | 6 | — | 0/6 |
+| `mod-104-cross-provider-prompt-authoring` | ✅ Complete | 23,285 | 7 | 6 | — | 6/6 |
 | `mod-105-prompt-versioning-and-lifecycle` | ✅ Complete | 18,805 | 7 | 5 | — | 0/5 |
 | `mod-106-prompt-centric-evaluation` | ✅ Complete | 21,932 | 8 | 6 | — | 0/6 |
 | `mod-107-prompt-safety-and-adversarial-robustness` | ✅ Complete | 23,900 | 8 | 6 | — | 0/6 |
