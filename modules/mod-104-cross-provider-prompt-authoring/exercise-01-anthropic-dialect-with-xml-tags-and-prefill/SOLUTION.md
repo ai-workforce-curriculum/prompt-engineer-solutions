@@ -120,7 +120,7 @@ Grading: six of seven pass = accept. Five = revise. Four or fewer = reject.
 - **Pasting the system string as the first `user` message.** This is the single most common error. It still works, but it loses the separation Anthropic's dialect gives you — reviewers can no longer diff durable policy from per-call content.
 - **Using generic tag names.** `<input>` and `<data>` are tags in name only. The point of XML tags is to give Claude a semantic handle; `<ticket>` and `<policy>` do that, `<input>` doesn't.
 - **Prefilling a different schema than the one declared.** The prompt says `{"label": ...}` but the prefill says `{"summary":`. Claude will follow the prefill, not the declared schema. Always diff the two.
-- **Prefilling with trailing whitespace.** `{"label": ` with a trailing space adds that space to the response. Anthropic's prefill continues from exactly the last character.
+- **Prefilling with trailing whitespace.** A prefill of `{"label":` followed by a trailing space adds that space to the response. Anthropic's prefill continues from exactly the last character.
 - **Treating the Anthropic dialect as JSON-mode.** Tags and prefill do not validate output. Parse and reject at the boundary; add a one-shot retry; or use tool-use with a JSON schema.
 - **Over-nesting XML.** Deeply nested `<a><b><c>` structures do not help Claude more than two shallow siblings. They do, however, increase the chance the model produces malformed closing tags in its output.
 - **Not pinning a model version.** Prompts written against one Claude generation can behave differently on the next. Pin the version, record the re-run date.

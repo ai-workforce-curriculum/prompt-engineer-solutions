@@ -28,7 +28,7 @@ Compared to managed providers, four things move from provider-side to author-sid
 | Chat template | Provider renders `system` / `user` / `assistant` turns into the right token sequence for the model. | **Author or SDK renders the template**; mis-rendered templates are the single biggest silent-degradation source. |
 | Structured output | Provider-side Structured Outputs / `response_schema` / tool-use with JSON Schema. | Inference-stack feature (grammar-constrained decoding, JSON mode) or application-side parse-and-retry. Not uniform. |
 | Safety / refusal | Provider pre- and post-filters. | Model's own fine-tuned refusal behaviour + author's system prompt. No provider filter. |
-| Tool calling | Provider-defined `tools` schema. | Model-family-specific (Llama 3's `<|python_tag|>` tool tokens, Mistral's `[TOOL_CALLS]` segment, or none). |
+| Tool calling | Provider-defined `tools` schema. | Model-family-specific (Llama 3's `<\|python_tag\|>` tool tokens, Mistral's `[TOOL_CALLS]` segment, or none). |
 
 Primary sources:
 - *Llama Model Cards & Prompt Formats* (<https://www.llama.com/docs/model-cards-and-prompt-formats/>) — Meta's canonical chat-template reference.
@@ -131,7 +131,7 @@ If the chosen stack does not support grammar constraints, the learner falls back
 
 | Ablation | What changes | What the data must show |
 |---|---|---|
-| D1 — mis-render the chat template | Replace `<|start_header_id|>system<|end_header_id|>` with the string `"System: "`. | A rise in instruction-following failures or JSON-shape drift demonstrates that the literal template tokens matter. |
+| D1 — mis-render the chat template | Replace `<\|start_header_id\|>system<\|end_header_id\|>` with the string `"System: "`. | A rise in instruction-following failures or JSON-shape drift demonstrates that the literal template tokens matter. |
 | D2 — drop constrained decoding | Remove the grammar / JSON-mode flag; fall back to parse-and-retry. | A rise in parse-retry rate and label-enum violations shows the constraint was doing work. |
 
 ### 2.8 What the open-weight dialect does *not* give you for free
