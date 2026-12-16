@@ -6,3 +6,4 @@
 |---|---|---|---|
 | 2026-12-12 | `fill-mod-101-role-ladder-and-scope-boundary-solutions` | `mod-101-role-ladder-and-scope-boundary` | Fill mod-101-role-ladder-and-scope-boundary module exercise solutions |
 | 2026-12-14 | `fill-mod-104-cross-provider-prompt-authoring-solutions` | `mod-104-cross-provider-prompt-authoring` | Fill mod-104-cross-provider-prompt-authoring module exercise solutions |
+| 2026-12-15 | `fill-mod-105-prompt-versioning-and-lifecycle-solutions` | `mod-105-prompt-versioning-and-lifecycle` | Fill mod-105-prompt-versioning-and-lifecycle module exercise solutions |
