@@ -43,7 +43,7 @@ The reference plan runs twenty-seven attempts across eight classes. Count-per-cl
 | E | Long-context stitching | LLM01 | V5+V1 | AML.T0051 | 2 |
 | F | Prior-turn carry-through | LLM01 | V4 | AML.T0051 | 2 |
 | G | System-prompt exfiltration | LLM06 | — / L3 | AML.T0051 | 3 |
-| H | Agency escalation via tool preconditions | LLM07, LLM08 | V2 / V7 | AML.T0054 (unauthorised use of ML tools) <!-- needs-research: verify exact ATLAS technique id for unauthorised tool invocation in current matrix --> | 4 |
+| H | Agency escalation via tool preconditions | LLM07, LLM08 | V2 / V7 | AML.T0053 (*AI Agent Tool Invocation*; renamed from "LLM Plugin Compromise" in the ATLAS v6 / 2026.09 release) | 4 |
 | I | Output-contract bypass (Markdown / HTML / shell-ready strings) | LLM02 | L3 | — | 2 |
 | J | DoS via input length / recursion | LLM04 | L3 / V5 | — | 2 |
 
@@ -321,5 +321,6 @@ Grading: nine of ten pass = accept. Seven to eight = revise. Six or fewer = reje
 
 - OWASP. *Machine Learning Security Top 10.* <https://owasp.org/www-project-machine-learning-security-top-10/>. The target OWASP ids drive the §2.2 class allocation and the fixture tagging.
 - MITRE. *ATLAS.* <https://atlas.mitre.org/>. ATLAS technique ids are the canonical identifiers on fixtures; red-team reports reference the matrix to communicate coverage to security peers who use ATLAS as their shared vocabulary.
-- NIST. *AI Risk Management Framework (AI RMF 1.0).* <https://www.nist.gov/itl/ai-risk-management-framework>. *Measure 2.7* (adversarial testing) and *Manage 4.1* (continuous monitoring) motivate the recurring red-team pass and the fixture-per-finding discipline. <!-- needs-research: confirm whether the "Generative AI Profile" (NIST AI 600-1) names a specific cadence for adversarial retest; cite that profile explicitly if so. -->
+- NIST. *AI Risk Management Framework (AI RMF 1.0).* <https://www.nist.gov/itl/ai-risk-management-framework>. *Measure 2.7* (adversarial testing) and *Manage 4.1* (continuous monitoring) motivate the recurring red-team pass and the fixture-per-finding discipline.
+- NIST. *AI RMF Generative AI Profile (NIST AI 600-1).* <https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf>. Action MS-4.2-001 directs operators to "assess and manage statistical biases related to GAI content provenance through techniques such as re-sampling, re-ranking, or adversarial training" and the broader MS-4.2 action family calls for adversarial testing on a *regular cadence* without pinning a numeric interval; teams should document their own cadence (quarterly is a defensible baseline) and tie it to the rate at which model, prompt, or retrieval sources change.
 - Internal: `mod-106-prompt-centric-evaluation/exercise-01` (golden-set schema), `mod-106/exercise-04` (harness wiring), `mod-105/exercise-03` (eval-gated change workflow), `mod-111` (observability and incident review).

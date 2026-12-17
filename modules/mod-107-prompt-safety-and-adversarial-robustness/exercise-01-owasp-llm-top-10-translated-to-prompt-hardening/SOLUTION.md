@@ -370,6 +370,6 @@ Grading: nine of ten pass = accept. Seven to eight = revise. Six or fewer = reje
 
 ## 6. References
 
-- OWASP. *Machine Learning Security Top 10.* <https://owasp.org/www-project-machine-learning-security-top-10/>. The authoritative list; the mapping in §2.1 derives directly from the project's category definitions. <!-- needs-research: confirm whether the learner's authoring date aligns with the "LLM Applications" variant (owasp-top-10-for-llm-applications) vs. the broader ML Top 10, and update the LLM01..LLM10 identifiers to match the current release numbering. -->
+- OWASP. *Top 10 for LLM Applications.* <https://genai.owasp.org/llm-top-10/>. The authoritative list; the mapping in §2.1 derives directly from the project's category definitions. Note that the 2025 release (v2.0, published 2024-11-18) reordered and renamed several entries relative to the earlier list used in §2.1 (e.g., *Sensitive Information Disclosure* moved to LLM02:2025; *Supply Chain* moved to LLM03:2025); re-pull before publication and update identifiers to the release in force at authoring time.
 - MITRE. *ATLAS — Adversarial Threat Landscape for AI Systems.* <https://atlas.mitre.org/>. Supplements OWASP with technique-level detail; the adversarial fixtures in §2.4 reference ATLAS technique ids so coverage can be traced to a shared catalogue.
 - NIST. *AI Risk Management Framework (AI RMF 1.0).* <https://www.nist.gov/itl/ai-risk-management-framework>. The *Govern* and *Manage* functions motivate the test-ownership matrix in §2.4 (risks require named owners, not categories).
