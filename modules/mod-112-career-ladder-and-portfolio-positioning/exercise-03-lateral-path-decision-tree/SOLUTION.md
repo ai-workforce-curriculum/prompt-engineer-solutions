@@ -188,7 +188,7 @@ The learner from ex-01 §2.7 (hypothetical `@alex-prompt`, C1 × S3 today, targe
 | T2 product sunset | no | Current product is not being wound down. |
 | T3 cohort mismatch | no | Current work is C1 and I want to stay C1. |
 | T4 segment misalignment | no | I like the vertical startup segment; I want more scale next, not escape. |
-| T5 comp plateau | <!-- needs-research: pull current levels.fyi band for senior-equivalent C1 × S3 before concluding --> | — |
+| T5 comp plateau | not assessed | T1 already triggers advancement; the learner would check their own current market band before relying on T5. |
 | T6 life change | no | — |
 
 At least one trigger (T1) holds → advance to Layer 1.
