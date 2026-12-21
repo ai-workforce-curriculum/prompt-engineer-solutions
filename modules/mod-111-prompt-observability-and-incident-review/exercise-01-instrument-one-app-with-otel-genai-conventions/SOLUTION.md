@@ -35,7 +35,7 @@ Version pins (record these in the app's `pyproject.toml` and in `work/exercise-0
 - `anthropic` Python SDK: pinned to a recent minor.
 - Model: `claude-opus-4-7` (pinned per mod-104 ex-03's cross-provider wrapper; the alias `claude-opus-4` is deliberately *not* used — provider aliases silently rotate and break the chapter-04 Pin 2).
 
-<!-- needs-research: confirm the current pinned OTel GenAI semantic-convention version at the time of implementation, and whether event attribute keys for tool-call arguments and content types have moved in the live spec. -->
+Spec status note: the GenAI section moved out of `open-telemetry/semantic-conventions` in v1.42.0 (2026-06-12) into the dedicated `open-telemetry/semantic-conventions-genai` repo; the first standalone release `v0.1.0` (2026-11-21) carries breaking changes and every `gen_ai.*` attribute is still marked **Development** (experimental). Re-pin and treat spec bumps as migrations before shipping. See <https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0>.
 
 ### 2.2 The instrumented app (`work/exercise-01/app.py`)
 
@@ -281,7 +281,7 @@ The chapter-02 pin list, with where each pin surfaces in each vendor's UI. Use t
 | OTel trace / span IDs                       | Trace ID (URL), span ID (panel)   | trace/span IDs on each node        | Run ID + trace ID                       |
 | app.request.feature_id / tenant_id          | Tag + Metadata                    | Metadata                           | Tags / Metadata                         |
 
-<!-- needs-research: confirm each vendor's current attribute-mapping behaviour for OTel GenAI inputs — specifically whether Langfuse still renders content from `gen_ai.*.message` events or has moved to a dedicated input/output field; whether Phoenix maps `gen_ai.*` keys through the OpenInference compatibility layer by default; whether LangSmith accepts non-LangChain OTLP clients speaking `gen_ai.*` on a public endpoint. -->
+Vendor mapping drifts; re-verify each cell against the vendor's current docs before shipping. The surface is actively moving: Phoenix added automatic `gen_ai.*` → OpenInference conversion in v15.10.0 (May 2026); Langfuse ingests `gen_ai.input.messages` / `gen_ai.output.messages` from the v1.37+ events-based format but has had rendering gaps against the newer event shape; LangSmith accepts OTLP from any client at `${LANGSMITH_ENDPOINT}/otel` and maps `gen_ai.*` alongside OpenInference / Traceloop / Logfire attributes. Pin the mapping to the vendor version your trace actually lands against.
 
 ### 2.5 Delivered artefacts
 
