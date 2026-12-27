@@ -2,14 +2,14 @@
 
 AI Workforce Curriculum · Level 30 · [learning](https://github.com/ai-workforce-curriculum/prompt-engineer-learning) · [solutions](https://github.com/ai-workforce-curriculum/prompt-engineer-solutions)
 
-_Generated 2026-12-20 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
-**Overall: 92%**
+**Overall: 100%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `████████░░` 85% | 55/65 exercises solved |
+| Solutions | `██████████` 100% | 65/65 exercises solved |
 
 ## Modules
 
@@ -25,8 +25,8 @@ _Generated 2026-12-20 by `aicg org completeness`._
 | `mod-108-structured-outputs-and-tool-call-prompts` | ✅ Complete | 24,763 | 7 | 5 | — | 5/5 |
 | `mod-109-agent-system-prompts-and-personas` | ✅ Complete | 31,359 | 8 | 6 | — | 6/6 |
 | `mod-110-cross-functional-prompt-collaboration` | ✅ Complete | 29,694 | 9 | 5 | — | 5/5 |
-| `mod-111-prompt-observability-and-incident-review` | ✅ Complete | 21,222 | 9 | 5 | — | 0/5 |
-| `mod-112-career-ladder-and-portfolio-positioning` | ✅ Complete | 17,737 | 5 | 5 | — | 0/5 |
+| `mod-111-prompt-observability-and-incident-review` | ✅ Complete | 21,222 | 9 | 5 | — | 5/5 |
+| `mod-112-career-ladder-and-portfolio-positioning` | ✅ Complete | 17,737 | 5 | 5 | — | 5/5 |
 
 ## How this is calculated
 
